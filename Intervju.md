@@ -15,4 +15,6 @@
 15. Da li je potrebno od korisnika tražiti "historiju vježbanja" tj. da li se plan koji daje aplikacija razlikuje na osnovu toga koliko često se korisnik bavi fizičkim aktivnostima? npr. neaktivan korisnih - 0 sati sedmično, relativno aktivan 1-2 sata sedmično itd. 
 16. Da li je potrebno imati različite teme koje korisnik može podešavati? 
 17. Da li je fokus na vremenskom periodu napretka ili na samom napretku? 
-18. Da li je potrebno omogućiti razmjenu iskustava među korisnicima ( neki oblik foruma i sl.)? 
+18. Da li je potrebno omogućiti razmjenu iskustava među korisnicima ( neki oblik foruma i sl.)?
+19. Da li je moguća promjena jezika?
+20. Koji je tačan naziv aplikacije? 
