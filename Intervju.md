@@ -18,3 +18,27 @@
 18. Da li je potrebno omogućiti razmjenu iskustava među korisnicima ( neki oblik foruma i sl.)?
 19. Da li je moguća promjena jezika?
 20. Koji je tačan naziv aplikacije? 
+
+
+Odgovori:
+1. Korisnik unosi ime, prezime, email, sifru, visinu, tezinu, datum rodjenja, spol i sve ostalo sto bi bilo bitno za fitnes aplikaciju.
+2. da
+3. da
+4. Ti dodatni podaci nisu potrebni.
+5. Korisnik bilja svoj cilj, ciljana kilaza nije potrebna.
+6. Treba omoguciti koristenje razlicitih sistema mjerenja.
+7. Mozete tako pratiti napredak. Takodjer se moze pratiti prema broju zavrsenih treninga i vremenu provedenom u koristenju aplikacije ( mjesec dana vjezbanja je napredak)
+8. Podaci se mogu unositi svakodnevno u formi odradjene fizicke aktivnosti ili promjene u tjelesnoj kilazi. Nije potrebno svaki dan unositi ove podatke.
+9. Aplikacija treba predloziti plan vjezbanja.
+10. Potrebno je imati sve te mogućnosti od kojih korisnik moze da odabere.
+11. Razliciti treninzi ce se dodjeljivati osobama razlicitog spola tj. postoji razlika u intenzitetu i glavnom fokusu vjezbanja.
+12. To je dodatna funkcionalnost koju mozete implementirati.
+13. Dobro bi bilo da taj opis bude slikovit ili cak i video.
+14. Notifikacije nisu potrebe.
+15. potrebno je korisnika pitati pri pravljenju racuna koliko je cesto aktivan tj. koliko je trenutno u formi za vjezbanje. Na osnovu toga se preporucuje intenzitet treninga.
+16. Bilo bi lijepo da aplikacija ima light i dark temu, ovo nije obavezna funkcionalnost.
+17. Fokus je na napretku.
+18. To nije potrebno implementirati.
+19. Bilo bi lijepo da aplikacija podrzava dva jezika.
+20. Naziv odredite sami.
+
